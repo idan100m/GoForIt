@@ -44,6 +44,7 @@ Engineering final project by **Maor Mordo & Idan Meir**.
 | **Personal challenges** | Server-generated goals (`raise_baseline`, `study_break_boost`, `campus_explorer`) with easy/medium/hard tiers. The client only shows them and lets you accept. → [`PersonalChallengesActivity.kt`][challenges] |
 | **Anti-cheat** | Detects clock manipulation and out-of-app edits to the saved step data, and gives each install its own device identity. → [`AntiCheatManager.kt`][anticheat] |
 | **Offline maps** | MapLibre map, GraphHopper foot routing, and an H3-indexed POI database - all bundled in the APK. Only place-name autocomplete needs internet. → [`MapAndRoutesActivity.kt`][map] |
+| **Safety overlay** | Colors Tel Aviv neighborhoods by crime risk, built from Israel Police crime statistics, so the user can see high-risk areas while planning a walk. |
 | **Notifications** | FCM reminders with per-user quiet hours, sent by a scheduled backend job. → [`firebaseMessagingService.kt`][fcm] |
 | **QA console** | A hidden acceptance-test screen, locked to one dedicated tester account. → [`QaActivity.kt`][qaactivity] |
 
@@ -267,6 +268,8 @@ The `feature.map` package gives a complete offline walking-route experience for 
 | [`RoutePlanner`][routeplanner] | Empty placeholder, reserved for future orchestration. |
 
 The sliders let you trade distance for pleasantness: how much you want parks, quiet residential streets, or busy areas, plus how many extra kilometres you're willing to walk for it.
+
+**Safety overlay (Tel Aviv):** a toggle on the map colors Tel Aviv neighborhoods by crime risk, from green (safest) to red (highest risk). The risk levels were computed from official Israel Police crime statistics, as incident density per area, and are stored in `assets/crime/`. The overlay is shown on the map for the user to see; it does not change the route calculation.
 
 ---
 
