@@ -1,0 +1,40 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.GoForIt" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/purple_200</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/black</item>
+
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">#1F2A44</item>
+        <item name="android:textColorHint">#7B8197</item>
+
+        <item name="android:statusBarColor">#F7F9F3</item>
+    </style>
+
+    <style name="QuietHourSliderLabel" parent="Widget.MaterialComponents.Tooltip">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="backgroundTint">#883FA8</item>
+    </style>
+
+    <style name="ProfileOutlinedInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">#F4F1FB</item>
+        <item name="boxStrokeColor">#7B8197</item>
+        <item name="hintTextColor">#7B8197</item>
+        <item name="android:textColorHint">#7B8197</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+    </style>
+  <!-- Base application theme. -->
+    <style name="Base.Theme.GoForIt" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+
+</resources>

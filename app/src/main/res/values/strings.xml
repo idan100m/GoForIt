@@ -1,0 +1,138 @@
+<resources>
+    <string name="app_name">GoForIt</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">GoForIt</string>
+    <string name="nav_header_subtitle">Walk your way</string>
+    <string name="nav_header_desc">GoForIt navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="lorem_ipsum">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
+        volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
+        dui nec risus. Maecenas non sodales nisi, vel dictum dolor. Class aptent taciti sociosqu ad
+        litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse blandit eleifend
+        diam, vel rutrum tellus vulputate quis. Aliquam eget libero aliquet, imperdiet nisl a,
+        ornare ex. Sed rhoncus est ut libero porta lobortis. Fusce in dictum tellus.\n\n
+        Suspendisse interdum ornare ante. Aliquam nec cursus lorem. Morbi id magna felis. Vivamus
+        egestas, est a condimentum egestas, turpis nisl iaculis ipsum, in dictum tellus dolor sed
+        neque. Morbi tellus erat, dapibus ut sem a, iaculis tincidunt dui. Interdum et malesuada
+        fames ac ante ipsum primis in faucibus. Curabitur et eros porttitor, ultricies urna vitae,
+        molestie nibh. Phasellus at commodo eros, non aliquet metus. Sed maximus nisl nec dolor
+        bibendum, vel congue leo egestas.\n\n
+        Sed interdum tortor nibh, in sagittis risus mollis quis. Curabitur mi odio, condimentum sit
+        amet auctor at, mollis non turpis. Nullam pretium libero vestibulum, finibus orci vel,
+        molestie quam. Fusce blandit tincidunt nulla, quis sollicitudin libero facilisis et. Integer
+        interdum nunc ligula, et fermentum metus hendrerit id. Vestibulum lectus felis, dictum at
+        lacinia sit amet, tristique id quam. Cras eu consequat dui. Suspendisse sodales nunc ligula,
+        in lobortis sem porta sed. Integer id ultrices magna, in luctus elit. Sed a pellentesque
+        est.\n\n
+        Aenean nunc velit, lacinia sed dolor sed, ultrices viverra nulla. Etiam a venenatis nibh.
+        Morbi laoreet, tortor sed facilisis varius, nibh orci rhoncus nulla, id elementum leo dui
+        non lorem. Nam mollis ipsum quis auctor varius. Quisque elementum eu libero sed commodo. In
+        eros nisl, imperdiet vel imperdiet et, scelerisque a mauris. Pellentesque varius ex nunc,
+        quis imperdiet eros placerat ac. Duis finibus orci et est auctor tincidunt. Sed non viverra
+        ipsum. Nunc quis augue egestas, cursus lorem at, molestie sem. Morbi a consectetur ipsum, a
+        placerat diam. Etiam vulputate dignissim convallis. Integer faucibus mauris sit amet finibus
+        convallis.\n\n
+        Phasellus in aliquet mi. Pellentesque habitant morbi tristique senectus et netus et
+        malesuada fames ac turpis egestas. In volutpat arcu ut felis sagittis, in finibus massa
+        gravida. Pellentesque id tellus orci. Integer dictum, lorem sed efficitur ullamcorper,
+        libero justo consectetur ipsum, in mollis nisl ex sed nisl. Donec maximus ullamcorper
+        sodales. Praesent bibendum rhoncus tellus nec feugiat. In a ornare nulla. Donec rhoncus
+        libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
+        vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
+    </string>
+    <!-- Toolbar / chrome -->
+    <string name="pc_back">Back</string>
+    <string name="pc_screen_title">Personal Challenges</string>
+    <string name="pc_refresh">Refresh</string>
+
+    <!-- Header -->
+    <string name="pc_subtitle">Choose one goal for today and earn bonus points.</string>
+    <string name="pc_one_per_day">One challenge per day</string>
+
+    <!-- Entry point on the Steps screen -->
+    <string name="pc_steps_card_subtitle">One daily goal, bonus points</string>
+
+    <!-- Loading / error / offline -->
+    <string name="pc_loading">Loading your challenges\u2026</string>
+    <string name="pc_error_generic">Something went wrong. Please try again.</string>
+    <string name="pc_retry">Retry</string>
+    <string name="pc_offline_cached">You\'re offline. Showing the last saved state \u2014 it may be out of date.</string>
+
+    <!-- Active-challenge status pill -->
+    <string name="pc_status_active">ACTIVE</string>
+    <string name="pc_status_completed">COMPLETED</string>
+    <string name="pc_status_expired">EXPIRED</string>
+
+    <!-- Active-challenge shared lines -->
+    <string name="pc_reward_line">Reward: +%1$d bonus points</string>
+    <string name="pc_time_remaining">Time left today: %1$s</string>
+    <string name="pc_window_time_remaining">Time left in your window: %1$s</string>
+    <string name="pc_window_starts_in">Your window starts in: %1$s</string>
+    <string name="pc_expired_window">This window has ended for today.</string>
+
+    <!-- Active-challenge progress bodies -->
+    <string name="pc_progress_baseline">%1$s / %2$s verified steps</string>
+    <string name="pc_progress_study">%1$s / %2$s steps during %3$s</string>
+    <string name="pc_progress_campus_steps">Steps: %1$s / %2$s</string>
+    <string name="pc_progress_campus_station">Bonus station: %1$d / %2$d</string>
+
+    <!-- Completion -->
+    <string name="pc_complete_title">Challenge complete</string>
+    <string name="pc_complete_reward">+%1$d bonus points added to today\'s score</string>
+
+    <!-- Raise Your Baseline -->
+    <string name="pc_baseline_title">Raise Your Baseline</string>
+    <string name="pc_baseline_desc">Walk more than your usual daily activity.</string>
+    <string name="pc_baseline_info">Your 7-day baseline: %1$s steps</string>
+    <string name="pc_baseline_easy" formatted="false">Easy \u00B7 10% \u00B7 +200 bonus points</string>
+    <string name="pc_baseline_medium" formatted="false">Medium \u00B7 20% \u00B7 +225 bonus points</string>
+    <string name="pc_baseline_hard" formatted="false">Hard \u00B7 30% \u00B7 +250 bonus points</string>
+    <string name="pc_baseline_target_hint">Pick a difficulty to see your target.</string>
+    <string name="pc_baseline_target_value">Target: %1$s verified steps from now</string>
+
+    <!-- Study-Break Boost -->
+    <string name="pc_study_title">Study-Break Boost</string>
+    <string name="pc_study_desc">Move during your usual slowest time of day.</string>
+    <string name="pc_study_window">Your focus window: %1$s</string>
+    <string name="pc_study_goal">Walk %1$s verified steps during this window</string>
+    <string name="pc_study_target_value">%1$s steps during %2$s</string>
+    <string name="pc_unknown_window">your focus window</string>
+
+    <!-- Campus Explorer -->
+    <string name="pc_campus_title">Campus Explorer</string>
+    <string name="pc_campus_desc">Rack up verified steps around campus.</string>
+    <string name="pc_campus_req_steps">Walk 1,200 verified steps inside the college perimeter</string>
+    <string name="pc_campus_req_station">Visit 1 verified bonus station</string>
+    <string name="pc_campus_note">Only one bonus-station visit is available each day.</string>
+    <string name="pc_campus_target_value">%1$s verified steps + 1 bonus station</string>
+
+    <!-- Actions / confirmation dialog -->
+    <string name="pc_start_challenge">Start challenge</string>
+    <string name="pc_not_now">Not now</string>
+    <string name="pc_pick_difficulty">Pick a difficulty first.</string>
+    <string name="pc_already_selected">You have already selected a challenge for today.</string>
+    <string name="pc_accept_failed">Couldn\'t start the challenge. Please try again.</string>
+    <string name="pc_confirm_body">%1$s\n\nReward: +%2$d bonus points.\n\nYou can activate only one challenge today and cannot change it later.</string>
+
+</resources>
